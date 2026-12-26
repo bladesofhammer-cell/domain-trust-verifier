@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bladesofhammer-cell/domain-trust-verifier",
+  "title": "Domain Trust Verifier",
+  "description": "B2B KYB domain trust scorer with SPF/DMARC/MX/security.txt checks and typosquat detection.",
+  "version": "1.0.0",
+  "websiteUrl": "https://bladesofhammer-cell.github.io/catalog/",
+  "repository": {
+    "url": "https://github.com/bladesofhammer-cell/domain-trust-verifier",
+    "source": "github",
+    "id": "1512702397"
+  },
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "transport": "stdio",
+      "entrypoint": "python mcp_server.py",
+      "sampleFeedUrl": "https://bladesofhammer-cell.github.io/feeds/domain-trust-verifier.json",
+      "tools": [
+        "assess_email_domain",
+        "detect_typosquat",
+        "evaluate_dns_auth_records"
+      ],
+      "distributionNote": "Run from source via stdio (`python mcp_server.py`) or self-host via Dockerfile. Add a PyPI/OCI package or /mcp Streamable HTTP endpoint before publishing to registry.modelcontextprotocol.io."
+    }
+  }
+}

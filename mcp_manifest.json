@@ -1,0 +1,14 @@
+{
+  "name": "domain-trust-verifier",
+  "version": "1.0.0",
+  "description": "Deterministic B2B KYB email verifier, IDN/punycode/homoglyph typosquat detector, and SPF/DMARC/MX/security.txt spoofing-risk evaluator. Zero dependencies, zero LLM calls.",
+  "transport": "stdio",
+  "command": "python",
+  "args": ["mcp_server.py"],
+  "tools": [
+    "assess_email_domain",
+    "detect_typosquat",
+    "evaluate_dns_auth_records"
+  ],
+  "tags": ["kyb", "email", "disposable-email", "typosquat", "homoglyph", "punycode", "spf", "dmarc", "mx", "security-txt", "mcp"]
+}
